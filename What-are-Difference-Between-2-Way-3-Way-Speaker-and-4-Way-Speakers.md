@@ -1,7 +1,7 @@
 One of the most critical components of a stereo system whether in your car or at home is the speaker set. We all know that music is usually recorded in such a way that the sound gets split up into two channels, the right channel and the left channel. However, manufacturers build speakers and speaker systems differently, and the quality of sound varies according to how we put a speaker system together.
 The difference between various speaker systems is the number of speakers that are hooked up together. Depending on this, you may get a 2 way, 3 way or 4 way speaker system. Here, we take a closer look at the difference between 2 way and 3 way speaker, 4 way speakers. However, before we get into the technicalities of different types of speakers, it would be a good idea get acquainted with the basic construction of a speaker and how it works.
 ![](https://i.imgur.com/VwirRqw.jpg)
-Read more: [How to Replace Car Speakers](https://github.com/Carspeakerland/carspeakerland/wiki/How-to-Replace-Car-Speakers-Change-Speakers-in-Car)
+Read more: How to Replace Car Speakers
 ## Loudspeaker Definition
 According to the Merriam-Webster dictionary, a loudspeaker or a speaker as we call them is a "device that changes electrical signals into sounds loud enough to be heard at a distance.”	
 ## How a Speaker Works
