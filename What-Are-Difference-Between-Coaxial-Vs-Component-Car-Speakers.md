@@ -1,4 +1,4 @@
-We all know that speakers are critical to the performance of a car stereo system. What is also important is the type of speakers that you need to use in your car stereo system. Here we take a closer look at [the difference between coaxial and component car speakers](https://github.com/Carspeakerland/carspeakerland/wiki/Difference-Between-Coaxial-Vs-Component-Car-Speakers), which are the two main categories which are used in cars today. Once you have gained a better understanding of these two types of speakers, you will be able to decide which type is most suitable for your purposes. 
+We all know that speakers are critical to the performance of a car stereo system. What is also important is the type of speakers that you need to use in your car stereo system. Here we take a closer look at the difference between coaxial and component car speakers, which are the two main categories which are used in cars today. Once you have gained a better understanding of these two types of speakers, you will be able to decide which type is most suitable for your purposes. 
 Many factors contribute to the performance of each type of speaker. Each of these two categories has their advantages and disadvantages, which we shall also discuss here.
 ![](https://i.imgur.com/ssMpuQQ.jpg)
 # Component Car Speakers
@@ -11,7 +11,7 @@ Sounds of lower frequency need to move considerably more air to create any appre
 Also known as a treble speaker, a tweeter is designed to reproduce high-frequency sound which may range from 2,000 Hz to 20,000 Hz. A tweeter will be able to replicate musical tones of a cymbal, snare drum or the higher notes of a guitar, trumpet or flute.
 ## Mid-Range Speakers
 You may have noticed that there is not full coverage of all frequencies by woofers and tweeters. That means that any frequencies between to upper limit of a woofer and the lower limit of a tweeter may get completely cut out and we will not be able to hear these sounds. This issue is resolved by mid-range speakers as they produce sounds of the middle frequencies that range between 250 Hz to 2000 Hz.
-See Also: [How to Change Car Speakers](https://github.com/Carspeakerland/carspeakerland/wiki/How-to-Replace-Car-Speakers-Change-Speakers-in-Car) 
+See Also: How to Change Car Speakers
 ## Crossovers
 A crossover is a set of filters which separate the high, low and mid-range frequencies. The audio signal that comes from an amplifier contains the entire spectrum of frequencies. The crossover sends audio signals to the speakers of the frequency range that each speaker can handle the best. The purest form of crossover has just two primary filters, but there are more complicated crossovers, like multi-band crossovers, active crossovers, and passive crossovers.
 ## Subwoofers
@@ -45,7 +45,7 @@ There are some very distinct benefits and drawbacks of using either of these two
 * Some coaxial car speakers tend to distort the sound at higher volumes
 * Almost impossible to upgrade – you can only replace coaxial car speakers with another set
 ![](https://i.imgur.com/E3Gf1vv.jpg)
-Read more: [How To Choose The Best Speaker For My Car](https://github.com/Carspeakerland/carspeakerland/wiki/How-To-Choose-The-Best-Speaker-For-My-Car)
+Read more: How To Choose The Best Speaker For My Car
 ## The Last Word
 As you have seen, each speaker system has myriad possibilities which each of their advantages and drawbacks. We cannot quantify the listening preferences of individual listeners. Due to this reason, you will find that some people are quite content to use coaxial car speakers while others will only settle for component car speakers.
 We have highlighted the difference between coaxial and component car speakers. Now it is up to you to decide what is best suited for your needs, which you will be in a better position to do after reading this article. We hope you enjoyed reading it and please do give us your valuable feedback and comments and we will be happy to respond. 
