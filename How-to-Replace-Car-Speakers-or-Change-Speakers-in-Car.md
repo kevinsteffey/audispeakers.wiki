@@ -50,4 +50,4 @@ Once you’re installed, test the battery one more time.
 Congratulations, you just replaced your first car speaker and saved some serious money.
 ## Conclusion
 Knowing how to replace your own speakers is a rewarding experience. Whether you’re replacing a burnt-out stock one or you bought a [Top best speaker for car](https://www.facebook.com/CarSpeakersReviewsHowToChooseTheBestCarSpeakers/) and gone for a major upgrade, this is the basis of all car audio knowledge.
-Of course, we rarely replace just one speaker. It’s a simple process though, so you should be good to go when the time comes to replace the next one. And who knows? There might be a lot more changes in the future if you got bit by the car audio b
+Of course, we rarely replace just one speaker. It’s a simple process though, so you should be good to go when the time comes to replace the next one. And who knows? There might be a lot more changes in the future if you got bit by the car audio  
